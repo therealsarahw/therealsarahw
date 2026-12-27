@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 44">
+<style>text{font:600 18px monospace;fill:#7744ac;opacity:0}text:first-of-type{opacity:1}@media(prefers-color-scheme:dark){text{fill:#e1b6ff}}@media(prefers-reduced-motion:no-preference){text{animation:type 24s infinite both}@keyframes type{0%{opacity:1;clip-path:inset(0 100% 0 0)}9%,15%{opacity:1;clip-path:inset(0)}16.6%,100%{opacity:0}}}</style>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:0s;animation-timing-function:steps(21)">Hey there, I'm Sarah!</text>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:4s;animation-timing-function:steps(23)">Self-hosting enthusiast</text>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:8s;animation-timing-function:steps(33)">Professional side project starter</text>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:12s;animation-timing-function:steps(45)">Building my own little corner of the internet</text>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:16s;animation-timing-function:steps(53)">Powered by curiosity and questionable sleep schedules</text>
+<text x="320" y="29" text-anchor="middle" style="animation-delay:20s;animation-timing-function:steps(26)">Pineapple belongs on pizza</text></svg>
