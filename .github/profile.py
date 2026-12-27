@@ -76,14 +76,14 @@ def render(days, counts, repos, stars, languages, issues, prs):
             delay = 8*(pos+65)/830
             svg.append(f'<rect class="tile" style="animation-delay:{delay:.2f}s" x="{pos-7}" y="195" width="14" height="14" rx="4" fill="{color}"/>')
     svg.append('<g fill="#ef82b9"><path stroke="#ef82b9" stroke-width="12" stroke-linecap="round" fill="none" d="M-55 202q12 -15 25 0t26 0"/><circle cy="202" r="10"/><circle cx="4" cy="199" r="2" fill="#351d50"/></g></svg>')
-    body = f"""**{repos} original public repositories** · ⭐ {stars} stars · {prs} public pull requests · {issues} public issues
+    body = f"""**{repos} original public repositories** · ⭐ Stars {stars} · {prs} public pull requests · {issues} public issues
 
 **Top languages by public code size**  
 {lang}
 
 ### 📈 My last seven days
 
-**{total} contributions** · **{delta:+d}** versus the previous seven days · Busiest day(s) {best}
+**{total} contributions** · **{delta:+d}** versus the previous seven days · {'Busiest days' if peak and current.count(peak)>1 else 'Busiest day'} {best}
 
 ![Daily contributions {', '.join(f'{d:%b %d} ({n})' for d,n in zip(days[-7:],current))} and a pink snake crossing the calendar](assets/week.svg)
 

@@ -99,14 +99,14 @@ JavaScript tools for cleaning up old Instagram likes and comments. Because who w
 ## 📊 My GitHub universe
 
 <!-- metrics:start -->
-**2 original public repositories** · ⭐ 1 stars · 3 public pull requests · 2 public issues
+**2 original public repositories** · ⭐ Stars 1 · 3 public pull requests · 2 public issues
 
 **Top languages by public code size**  
 JavaScript 100.0%
 
 ### 📈 My last seven days
 
-**309 contributions** · **+309** versus the previous seven days · Busiest day(s) Tue
+**309 contributions** · **+309** versus the previous seven days · Busiest day Tue
 
 ![Daily contributions Dec 21 (29), Dec 22 (64), Dec 23 (54), Dec 24 (32), Dec 25 (43), Dec 26 (44), Dec 27 (43) and a pink snake crossing the calendar](assets/week.svg)
 
