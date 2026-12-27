@@ -20,7 +20,7 @@ I'm a proud transgender woman, Army veteran, and advocate for equality and inclu
 
 > 🐳 **If it can run in Docker, I'll probably put it in Docker.**
 >
-> A special thank you to [@alexengineer](https://github.com/alexengineer) for enabling this particular obsession. 💜
+> A special thank you to @alexengineer for enabling this particular obsession. 💜
 
 <img src="assets/divider.svg" width="100%" alt="">
 
