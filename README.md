@@ -66,8 +66,6 @@ Some of my favorite projects are still behind closed doors. Until they're ready 
 JavaScript tools for cleaning up old Instagram likes and comments. Because who wants their 2013 Instagram activity haunting them forever?
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Stars](https://img.shields.io/github/stars/therealsarahw/InstagramScrub?color=C084FC)
-![Last commit](https://img.shields.io/github/last-commit/therealsarahw/InstagramScrub?color=F9A8D4)
 
 <img src="assets/divider.svg" width="100%" alt="">
 
