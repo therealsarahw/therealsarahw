@@ -42,7 +42,7 @@
 <rect class="tile" style="animation-delay:5.85s" x="535" y="195" width="14" height="14" rx="4" fill="#9761db"/>
 <rect class="tile" style="animation-delay:6.02s" x="553" y="195" width="14" height="14" rx="4" fill="#bba5df"/>
 <rect class="tile" style="animation-delay:6.20s" x="571" y="195" width="14" height="14" rx="4" fill="#bba5df"/>
-<rect x="613" y="74" width="50" height="63" rx="6" fill="url(#bar)"/><text x="638" y="65">43</text><text x="638" y="163">Dec 27</text>
+<rect x="613" y="72" width="50" height="65" rx="6" fill="url(#bar)"/><text x="638" y="63">44</text><text x="638" y="163">Dec 27</text>
 <rect class="tile" style="animation-delay:6.43s" x="595" y="195" width="14" height="14" rx="4" fill="#9761db"/>
 <rect class="tile" style="animation-delay:6.60s" x="613" y="195" width="14" height="14" rx="4" fill="#9761db"/>
 <rect class="tile" style="animation-delay:6.78s" x="631" y="195" width="14" height="14" rx="4" fill="#9761db"/>
