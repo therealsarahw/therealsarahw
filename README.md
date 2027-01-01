@@ -104,9 +104,9 @@ JavaScript 100.0%
 
 ### 📈 My last seven days
 
-**385 contributions** · **+163** versus the previous seven days · Busiest day Thu
+**486 contributions** · **+264** versus the previous seven days · Busiest day Thu
 
-![Daily contributions Dec 26 (44), Dec 27 (71), Dec 28 (70), Dec 29 (52), Dec 30 (45), Dec 31 (102), Jan 01 (1) and a pink snake crossing the calendar](assets/week.svg)
+![Daily contributions Dec 26 (44), Dec 27 (71), Dec 28 (70), Dec 29 (52), Dec 30 (45), Dec 31 (203), Jan 01 (1) and a pink snake crossing the calendar](assets/week.svg)
 
 <sub>Through January 01, 2027 UTC, including today so far. The snake follows the seven daily activity blocks.</sub>
 <!-- metrics:end -->
